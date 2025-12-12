@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Transaksi Penjualan</h2>
+
+{% if error %}
+<div class="error">{{ error }}</div>
+{% endif %}
+
+<form method="post">
+    <input name="no" placeholder="No Transaksi" required>
+    <input name="tgl" placeholder="YYYY-MM-DD" required>
+    <input name="pel" placeholder="ID Pelanggan" required>
+    <input name="peg" placeholder="ID Pegawai" required>
+    <input name="kode" placeholder="Kode Produk" required>
+    <input name="jumlah" type="number" placeholder="Jumlah" required>
+    <input name="id_bayar" placeholder="ID Pembayaran" required>
+    <input name="metode" placeholder="Metode Bayar" required>
+
+    <button>Proses Transaksi</button>
+</form>
+
+{% endblock %}

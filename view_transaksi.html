@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>View Transaksi</h2>
+
+<table>
+<tr>
+{% for col in data[0] %}
+    <th>Data</th>
+{% endfor %}
+</tr>
+
+{% for row in data %}
+<tr>
+{% for col in row %}
+    <td>{{ col }}</td>
+{% endfor %}
+</tr>
+{% endfor %}
+</table>
+
+{% endblock %}

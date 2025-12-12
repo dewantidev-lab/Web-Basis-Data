@@ -1,0 +1,1 @@
+DATABASE_URL = "mysql+pymysql://root:AeRi9gCh!2025#@localhost:3306/db_fashion_store"

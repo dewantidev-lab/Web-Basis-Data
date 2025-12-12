@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Tambah Stok Produk</h2>
+
+<form method="post">
+    <label>Kode Produk</label>
+    <input name="kode" required>
+
+    <label>Jumlah</label>
+    <input name="jumlah" type="number" required>
+
+    <button>Tambah Stok</button>
+</form>
+
+{% endblock %}

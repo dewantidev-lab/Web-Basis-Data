@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Cek Harga Produk</h2>
+
+<form method="post">
+    <label>Kode Produk</label>
+    <input name="kode" required>
+    <button>Cek Harga</button>
+</form>
+
+{% if harga %}
+<div class="info-box">
+    Harga Produk: <b>{{ harga }}</b>
+</div>
+{% endif %}
+
+{% endblock %}
